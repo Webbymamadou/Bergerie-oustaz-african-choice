@@ -1,0 +1,90 @@
+main.apropos {
+  max-width: 850px;
+  margin: 40px auto;
+  padding: 30px;
+  background-color: white;
+  border-radius: 10px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.1);
+  line-height: 1.8;
+  font-size: 17px;
+  color: #333;
+}
+
+main.apropos h1 {
+  color: green;
+  text-align: center;
+  margin-bottom: 30px;
+  font-size: 28px;
+}
+
+main.apropos p {
+  margin-bottom: 20px;
+}
+
+main.apropos strong {
+  color: #000;
+}
+
+main.apropos em {
+  font-style: italic;
+  color: #555;
+}
+
+header {
+  background-color: green;
+  color: white;
+  padding: 15px 20px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 20px;
+  font-weight: bold;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 15px;
+  margin: 0;
+  padding: 0;
+}
+
+nav ul li a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  transition: color 0.3s;
+}
+
+nav ul li a:hover {
+  text-decoration: underline;
+  color: #ffe;
+}
+
+h1 {
+  text-align: center;
+  color: green;
+  margin-top: 40px;
+}
+
+footer{
+    color: rgb(0, 0, 0);
+    text-align: center;
+    text-decoration: double;
+}
+
+@media screen and (max-width:480px) {
+       nav ul li a{
+        text-align: left;
+        font-size: 70%;
+       }
+
+       .logo{
+        font-size: 70%;
+       }
+
+}
